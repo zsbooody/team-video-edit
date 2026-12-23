@@ -1,0 +1,6 @@
+interface:
+  display_name: "小组口播与纪实剪辑"
+  short_description: "从素材审看与音乐分析到剪辑、声音设计、成片验证和版本迭代"
+  default_prompt: "用 $team-video-edit 按我这次的要求制作或继续剪辑视频，结合素材、音乐和叙事决定具体风格，检查并交付成片。"
+policy:
+  allow_implicit_invocation: false
